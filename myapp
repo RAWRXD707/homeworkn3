@@ -1,0 +1,14 @@
+from django.http import HttpResponse
+
+def mziuri_view(request):
+    message = """
+    <html>
+        <head>
+      <title>Mziuri</title>
+        </head>
+        <body>
+            <p>mariam kapanadze</p>
+        </body>
+    </html>
+    """
+    return HttpResponse(message)
